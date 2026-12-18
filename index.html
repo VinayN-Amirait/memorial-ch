@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>Remembering — A Life Well Loved</title>
+  <meta name="description" content="A place to remember, share stories, and keep the memories close.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="#home">IN LOVING MEMORY<span> A place to remember</span></a>
+  <nav><a href="#story">His story</a><a href="#memories">Memories</a><a href="#letters">Letters</a><a href="#visit">Share a memory</a></nav>
+  <button class="nav-quiet" id="family-open">Family space ↗</button>
+  <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">☰</button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">FOREVER PART OF OUR STORY</p>
+    <h1>A life remembered.<br><em>A love that remains.</em></h1>
+    <p class="hero-intro">Some people leave footprints on our hearts that time can never erase. This is a place to gather the stories, photographs and little moments that keep his memory close.</p>
+    <a class="button button-dark" href="#memories">Remember with us <span>↗</span></a>
+    <p class="hero-note">With love, from his family</p>
+  </div>
+  <div class="hero-photo-wrap">
+    <img class="hero-photo" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=85" alt="Sunlit landscape at golden hour">
+    <div class="photo-caption"><span class="caption-line"></span><span>A life made beautiful by the people in it</span></div>
+  </div>
+  <div class="hero-index">01 <span>/</span> REMEMBER</div>
+</section>
+<section class="intro-strip" id="story">
+  <div class="section-kicker">A LIFE WELL LOVED <span>—</span> HIS STORY</div>
+  <div class="intro-grid">
+    <h2>More than dates.<br><em>A thousand moments.</em></h2>
+    <div><p class="body-large">He was a son, a husband, a father, a friend. He was the familiar voice, the generous heart, the person who made ordinary days mean something.</p><p class="muted">This space is a living collection of the moments that made him who he was — told by the people who knew and loved him.</p></div>
+  </div>
+  <div class="story-image-row">
+    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=85" alt="Morning light across a quiet field">
+    <blockquote>“The best way to keep someone close is to keep telling their stories.”</blockquote>
+    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=85" alt="Still mountain lake">
+  </div>
+</section>
+<section class="memories-section" id="memories">
+  <div class="section-top"><div><p class="eyebrow">THE MOMENTS WE KEEP</p><h2>Stories that stay.</h2></div><p class="section-aside">A collection of photographs, words and memories shared by the people whose lives he touched.</p></div>
+  <div class="filter-row"><div class="filters"><button class="filter active" data-filter="all">All memories</button><button class="filter" data-filter="photo">Photographs</button><button class="filter" data-filter="story">Stories</button></div><button class="text-link" id="share-open">Share your memory <span>↗</span></button></div>
+  <div class="memory-grid" id="memory-grid">
+    <article class="memory-card memory-tall" data-kind="photo"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=85" alt="Family walking together"><div class="memory-meta"><span>PHOTOGRAPH · A FAMILY DAY</span><h3>The days we wish we could replay</h3><p>Shared with love by the family</p></div></article>
+    <article class="memory-card" data-kind="story"><div class="quote-card"><span class="quote-mark">“</span><p>He had a way of making everyone feel like they belonged. You never left his company without feeling a little lighter.</p><span class="quote-by">A FRIEND · A FAVOURITE MEMORY</span></div><div class="memory-meta"><span>STORY</span><h3>The gift of making people feel at home</h3></div></article>
+    <article class="memory-card" data-kind="photo"><img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?auto=format&fit=crop&w=900&q=85" alt="Golden sunset over the sea"><div class="memory-meta"><span>PHOTOGRAPH · QUIET MOMENTS</span><h3>His favourite kind of evening</h3><p>Shared by someone who remembers</p></div></article>
+  </div>
+  <p class="empty-note" id="empty-note" hidden>No memories in this category yet. <button class="inline-link" id="empty-share">Be the first to share one.</button></p>
+  <div class="center-action"><button class="button button-outline" id="share-open-bottom">Add to the collection <span>＋</span></button></div>
+</section>
+<section class="letters-section" id="letters">
+  <div class="letters-copy"><p class="eyebrow">WORDS FOR ANOTHER DAY</p><h2>Some words are<br><em>meant to be kept.</em></h2><p>Letters, memories and photographs can be left privately for the family — words to return to when the time feels right.</p><button class="button button-light" id="letter-open">Leave a private letter <span>↗</span></button></div>
+  <div class="letters-art"><div class="letter-paper"><span class="paper-date">WHENEVER YOU'RE READY</span><div class="paper-rule"></div><p>For the days when you want to remember…</p><div class="paper-sign">With love, always.</div></div><span class="art-caption">A little something<br>to hold on to.</span></div>
+</section>
+<section class="share-band" id="visit"><div><p class="eyebrow">YOUR MEMORY BELONGS HERE</p><h2>Big stories. Small moments.<br><em>Every one matters.</em></h2></div><div><p>If you knew him, you have something worth sharing. A photograph, a story, a lesson, a laugh — we would be grateful to have it.</p><button class="button button-dark" id="share-open-band">Share a memory <span>↗</span></button></div></section>
+</main>
+<footer><a class="wordmark" href="#home">IN LOVING MEMORY<span> A place to remember</span></a><p>Made with love. Kept in memory.</p><button class="footer-link" id="admin-open">Family &amp; administrator access</button></footer>
+
+<div class="modal-backdrop" id="share-modal" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="share-title"><button class="modal-close" data-close>×</button><p class="eyebrow">ADD TO THE COLLECTION</p><h2 id="share-title">Share a memory.</h2><p class="modal-lead">A few words, a photograph, a story — share whatever feels right.</p>
+<form id="memory-form"><label>Your name<input name="name" required placeholder="How should we credit you?"></label><label>Your memory<textarea name="message" required rows="4" placeholder="Tell us what you remember…"></textarea></label><label>Add photographs or video<input name="files" type="file" accept="image/*,video/*" multiple></label><div class="file-hint">You can select more than one file. Large videos may need to be shared separately.</div>
+<fieldset><legend>How would you like this memory shared?</legend><label class="choice"><input type="radio" name="visibility" value="public" checked><span><b>Public memory</b><small>May be reviewed and added to the public gallery.</small></span></label><label class="choice"><input type="radio" name="visibility" value="private"><span><b>Private for the family</b><small>Not intended for the public gallery.</small></span></label></fieldset>
+<div class="private-fields" id="private-fields" hidden><label>Who is this for?<select name="recipient"><option value="family">The family</option><option value="wife">His wife</option><option value="child-one">Child one</option><option value="child-two">Child two</option></select></label><label>When should it be opened? (optional)<input name="milestone" placeholder="e.g. 18th birthday, or a date"></label></div>
+<label class="consent"><input type="checkbox" required> I confirm I have permission to share the content I've submitted.</label><button class="button button-dark full" type="submit">Submit memory <span>↗</span></button><p class="form-footnote">Submissions are shown as a local demo in this preview. A secure server is required for real private delivery.</p></form><div class="success-state" id="share-success" hidden><div class="success-icon">✓</div><h3>Thank you for sharing.</h3><p>Your memory has been added to this preview. The family will be grateful for it.</p><button class="button button-outline" data-close>Close</button></div></section></div>
+
+<div class="modal-backdrop" id="family-modal" aria-hidden="true"><section class="modal small-modal" role="dialog" aria-modal="true"><button class="modal-close" data-close>×</button><p class="eyebrow">A PRIVATE PLACE</p><h2>Family space.</h2><p class="modal-lead">This area is reserved for family members.</p><form id="family-form"><label>Access code<input type="password" required placeholder="Enter family access code"></label><button class="button button-dark full">Continue <span>↗</span></button><p class="form-footnote">Demo access code: <b>remember</b>. Replace with secure authentication before launch.</p></form></section></div>
+
+<div class="modal-backdrop" id="admin-modal" aria-hidden="true"><section class="modal small-modal" role="dialog" aria-modal="true"><button class="modal-close" data-close>×</button><p class="eyebrow">SITE MANAGEMENT</p><h2>Administrator access.</h2><form id="admin-form"><label>Demo password<input type="password" required placeholder="Enter password"></label><button class="button button-dark full">Open dashboard <span>↗</span></button><p class="form-footnote">Demo password: <b>admin123</b>. This is not secure authentication.</p></form></section></div>
+
+<div class="dashboard" id="dashboard" aria-hidden="true"><div class="dash-header"><div><p class="eyebrow">PRIVATE PREVIEW</p><h2>Memory dashboard</h2></div><button class="button button-outline" id="dash-close">Close ×</button></div><div class="dash-tabs"><button class="dash-tab active" data-tab="submissions">Submissions</button><button class="dash-tab" data-tab="private">Private memories</button><button class="dash-tab" data-tab="archive">Archive</button></div><div id="dash-content"></div></div>
+<script src="app.js"></script>
+</body></html>
